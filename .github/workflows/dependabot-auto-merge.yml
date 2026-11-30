@@ -82,6 +82,15 @@ jobs:
             exit 0
           fi
 
+          # Two Dependabot PRs opened together race: once the first is merged,
+          # the second conflicts with main. Dependabot rebases it on its own,
+          # and the rebase re-runs this workflow, so exit cleanly here.
+          MERGEABLE=$(gh pr view "$PR_URL" --json mergeable --jq '.mergeable')
+          if [ "$MERGEABLE" = "CONFLICTING" ]; then
+            echo "::notice::PR conflicts with main — waiting for Dependabot to rebase it."
+            exit 0
+          fi
+
           gh pr merge --squash "$PR_URL"
 
           # A merge made with GITHUB_TOKEN does not trigger `push` workflows,
