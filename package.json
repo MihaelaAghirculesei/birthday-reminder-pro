@@ -147,19 +147,21 @@
     "http-cache-semantics": "^4.3.0",
     "uuid": "^11.1.1",
     "vite": "^8.3.3",
-    "glob@10": "^14.0.4",
-    "glob@13": "^14.0.4",
+    "websocket-driver": "^0.8.3",
+    "glob@10": "^14.0.7",
+    "glob@13": "^14.0.7",
+    "minimatch@11": "^11.0.10",
     "eslint": {
-      "minimatch": "^11.0.5"
+      "minimatch": "^11.0.10"
     },
     "@eslint/config-array": {
-      "minimatch": "^11.0.5"
+      "minimatch": "^11.0.10"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.5"
+      "minimatch": "^11.0.10"
     },
     "test-exclude": {
-      "minimatch": "^11.0.5"
+      "minimatch": "^11.0.10"
     }
   }
 }
