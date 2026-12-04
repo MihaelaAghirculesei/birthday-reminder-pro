@@ -1,3 +1,10 @@
+## [1.4.8](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/compare/v1.4.7...v1.4.8) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** override websocket-driver, minimatch and glob ([#174](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/issues/174)) ([fb7eff1](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/commit/fb7eff1e03b4358898e36716ba823a77e32b1ad8))
+
 ## [1.4.7](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/compare/v1.4.6...v1.4.7) (2026-11-24)
 
 
