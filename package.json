@@ -85,7 +85,7 @@
     "@angular/compiler-cli": "^22.3.2",
     "@angular/language-service": "^22.3.2",
     "@capacitor/android": "^8.6.3",
-    "@capacitor/cli": "^8.6.3",
+    "@capacitor/cli": "^9.0.0",
     "@capacitor/core": "^8.6.3",
     "@capacitor/local-notifications": "^8.3.1",
     "@commitlint/cli": "^21.3.0",
