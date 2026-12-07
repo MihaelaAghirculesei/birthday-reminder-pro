@@ -15,13 +15,14 @@ name: Dependabot auto-merge
 # dependency bumps because baseline screenshots shift — that's expected, not
 # a real problem, and used to make every PR here look "failed").
 #
-# pull_request_target (not workflow_run): dependabot/fetch-metadata needs a
-# real `pull_request` event payload to read the update metadata from — it
-# does not work against workflow_run (see dependabot/fetch-metadata#490).
-# Safe here because this job never checks out or executes the PR's code, it
-# only reads Dependabot's metadata and drives the GitHub API via `gh`.
+# pull_request (not workflow_run): dependabot/fetch-metadata needs a real
+# `pull_request` event payload to read the update metadata from — it does not
+# work against workflow_run (see dependabot/fetch-metadata#490). Not
+# pull_request_target either: GitHub blocks that event on public repositories
+# by default. For a Dependabot PR, the `permissions` block below still grants
+# the token write access, and this job never checks out the PR's code.
 on:
-  pull_request_target:
+  pull_request:
     branches: [main]
 
 permissions:
