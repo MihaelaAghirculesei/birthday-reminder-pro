@@ -4,6 +4,8 @@ A birthday management application built with Angular 22. Never forget a birthday
 
 **Live demo:** [birthday-reminder-aghirculesei.pages.dev](https://birthday-reminder-aghirculesei.pages.dev) — works without an account; use the gear icon → "Load Test Data" to explore with sample entries.
 
+**Case study:** [aghirculesei.de/case-study/birthday-reminder](https://aghirculesei.de/case-study/birthday-reminder/) — the problem, the design decisions and the results, on my portfolio.
+
 [![CI](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/actions/workflows/ci.yml)
 [![Angular](https://img.shields.io/badge/Angular-22-red?logo=angular)](https://angular.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-blue?logo=typescript)](https://www.typescriptlang.org/)
