@@ -44,7 +44,6 @@
     "ci:local": "npm run validate:ci && npm run ci:security && npm run ci:quality && npm run test:ci && npm run e2e:ci && npm run ci:build",
     "clean": "npx rimraf node_modules dist .angular",
     "clean:all": "npm cache clean --force && npx rimraf node_modules dist .angular",
-    "postinstall": "node scripts/check-install.js",
     "prepare": "husky",
     "lighthouse:ci": "node scripts/kill-port.js 4000 && npm run build && npx @lhci/cli autorun",
     "test:rules": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config rules-tests/jest.config.mjs",
