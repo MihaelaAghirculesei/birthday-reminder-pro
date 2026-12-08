@@ -1,3 +1,10 @@
+## [1.4.9](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/compare/v1.4.8...v1.4.9) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** override tar to v8 to clear security advisories ([#184](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/issues/184)) ([a204e4e](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/commit/a204e4ed9f439d00252254da2d563133c30713b2))
+
 ## [1.4.8](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/compare/v1.4.7...v1.4.8) (2026-12-04)
 
 
