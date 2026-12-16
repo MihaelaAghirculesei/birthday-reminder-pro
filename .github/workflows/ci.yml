@@ -351,7 +351,9 @@ jobs:
         env:
           SENTRY_ORG: ${{ secrets.SENTRY_ORG }}
           SENTRY_PROJECT: ${{ secrets.SENTRY_PROJECT }}
-        run: npx @sentry/cli sourcemaps upload --org "$SENTRY_ORG" --project "$SENTRY_PROJECT" dist/birthday-reminder-pro/browser
+        # @sentry/cli 4 dropped --org/--project on this command; it reads
+        # SENTRY_ORG and SENTRY_PROJECT from the environment above instead.
+        run: npx @sentry/cli sourcemaps upload dist/birthday-reminder-pro/browser
 
       - name: Strip source maps before deploy
         # Hidden source maps are never linked from the shipped JS, but leaving the
