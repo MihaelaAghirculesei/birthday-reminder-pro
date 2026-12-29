@@ -1,3 +1,10 @@
+## [1.4.10](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/compare/v1.4.9...v1.4.10) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** patch vite and unblock CI ([#209](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/issues/209)) ([e839cd0](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/commit/e839cd0655d60a682ff381f7962cf1256be468fa))
+
 ## [1.4.9](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/compare/v1.4.8...v1.4.9) (2026-12-08)
 
 
