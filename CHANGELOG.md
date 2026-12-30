@@ -1,3 +1,10 @@
+## [1.4.11](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/compare/v1.4.10...v1.4.11) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** patch minimatch and tar ([e151ea9](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/commit/e151ea91c6ee028caad418783af44acbff14f790))
+
 ## [1.4.10](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/compare/v1.4.9...v1.4.10) (2026-12-29)
 
 
