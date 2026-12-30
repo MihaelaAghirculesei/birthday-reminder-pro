@@ -9,7 +9,7 @@ A birthday management application built with Angular 22. Never forget a birthday
 [![CI](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/MihaelaAghirculesei/birthday-reminder-pro/actions/workflows/ci.yml)
 [![Angular](https://img.shields.io/badge/Angular-22-red?logo=angular)](https://angular.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-blue?logo=typescript)](https://www.typescriptlang.org/)
-[![Capacitor](https://img.shields.io/badge/Capacitor-8-blue?logo=capacitor)](https://capacitorjs.com/)
+[![Capacitor](https://img.shields.io/badge/Capacitor-9-blue?logo=capacitor)](https://capacitorjs.com/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
@@ -136,7 +136,7 @@ Core capabilities:
 - DevTools for debugging
 
 **Mobile & PWA**
-- Capacitor 8 for Android
+- Capacitor 9 for Android
 - Angular Service Worker for offline caching
 - @capacitor/local-notifications for native notifications
 
