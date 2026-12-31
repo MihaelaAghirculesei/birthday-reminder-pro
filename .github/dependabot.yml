@@ -63,6 +63,11 @@ updates:
       # Must match the Node major pinned in .node-version (read by all workflows).
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # The current majors need Node 26; hold them until .node-version moves.
+      - dependency-name: "semantic-release"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@semantic-release/*"
+        update-types: ["version-update:semver-major"]
       # The supported Vitest major is pinned by @angular/build (^4 || ^5 on Angular 22).
       - dependency-name: "vitest"
         update-types: ["version-update:semver-major"]
